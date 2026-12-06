@@ -3,6 +3,9 @@ from app.tickets import niveau_priorite
 
 
 class TestPriorite(unittest.TestCase):
+    def test_critique(self):
+        self.assertEqual(niveau_priorite("Critique"), 4)
+        
     def test_haute(self):
         self.assertEqual(niveau_priorite("haute"), 3)
 
